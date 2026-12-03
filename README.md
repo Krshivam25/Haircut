@@ -64,7 +64,7 @@ Statuses, exit values and warnings are Haircut's own estimates built from CoinGe
 Requires Node 20+ and a CoinGecko API key with access to the on-chain wallet endpoints.
 
 ```bash
-git clone https://github.com/shivam-V8/Haircut.git
+git clone https://github.com/Krshivam25/Haircut.git
 cd Haircut
 npm install
 cp .env.example .env.local   # then fill in your keys
