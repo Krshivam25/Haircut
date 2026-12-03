@@ -2,6 +2,8 @@
 
 **Your Solana wallet says one number. The market pays another.**
 
+**Live:** https://haircut-tau.vercel.app
+
 Wallets value your tokens as *last price × balance*. That counts tokens nobody has traded in weeks, pools too thin to sell into, fake copies of real tokenized stocks, and airdropped junk. Haircut shows what your wallet could **actually sell for**, explains every problem token in plain English, and then cleans the junk out in one signed transaction, so the SOL locked as account rent comes back to you.
 
 Built for **Long Tail: a CoinGecko API Hackathon on Solana** (Consumer Apps track).
